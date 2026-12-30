@@ -18,9 +18,9 @@ I expect to graduate in February 2027 and am open to research opportunities in g
 ## News
 
 - **[Dec. 2026]** Two papers, on [intensity saturation](https://openreview.net/forum?id=IulkmLt3Qk) and [memorization detection](https://openreview.net/forum?id=kz4LsXfdX1) in diffusion models, were accepted to ICLR 2027.
-- **[Dec. 2026]** I gave a talk on intensity saturation at GITW 2026, Waseda University, Tokyo.
-- **[Nov. 2026]** I presented a poster on intensity saturation at the KAIA Fall Conference 2026.
-- **[Jul. 2026]** I presented a poster on memorization detection at the FoGen Workshop, ICML 2026, in Seoul.
+- **[Dec. 2026]** I gave a talk on intensity saturation at [GITW 2026](https://gitw2026.w.waseda.jp/), Waseda University, Tokyo.
+- **[Nov. 2026]** I presented a poster on intensity saturation at the [KAIA Fall Conference 2026](https://aiassociation.kr/Conference/ConferenceView.asp?AC=0&CODE=CC20260901&B_CATE=BBC1).
+- **[Jul. 2026]** I presented a poster on memorization detection at the [FoGen Workshop](https://fdgm-workshop.github.io/FDGM_ICML2026/), ICML 2026, in Seoul.
 
 {% include_relative _includes/publications.md %}
 
