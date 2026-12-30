@@ -1,0 +1,7 @@
+@inproceedings{shin2027intensity,
+  title   = {Understanding Intensity Saturation in Diffusion Models through Data Covariance},
+  author  = {Shin, Changsu and Lee, Sungyoon},
+  booktitle = {International Conference on Learning Representations (ICLR)},
+  year    = {2027},
+  url     = {https://openreview.net/forum?id=IulkmLt3Qk}
+}

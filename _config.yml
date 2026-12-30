@@ -1,0 +1,48 @@
+# Basic Information
+title: Changsu Shin
+position: M.S. Student
+affiliation: Hanyang University
+affiliation_link: https://www.hanyang.ac.kr/web/eng
+email: changsu802 (at) hanyang.ac.kr
+
+# Search Engine Optimization (SEO)
+# The following information is used to improve the website traffic from search engines, e.g., Google.
+keywords: Changsu Shin, diffusion models, flow matching, generative models, Hanyang University
+description: Changsu Shin is an M.S. student at Hanyang University working on diffusion and flow-based generative models.
+canonical: https://scs-hanyang.github.io/
+
+# Links
+# If you don't need one of them, you may delete the corresponding line.
+google_scholar: https://scholar.google.com/citations?user=QBAKrXEAAAAJ
+cv_link: assets/files/Changsu_Shin_CV.pdf
+github_link: https://github.com/SCS-hanyang
+linkedin: https://www.linkedin.com/in/changsu-shin-6346833a5/
+
+# Images (e.g., your profile picture and your website's favicon)
+# "favicon" and "favicon_dark" are used for the light and dark modes, respectively.
+avatar: ./assets/img/avatar.png
+favicon: ./assets/img/favicon.png
+favicon_dark: ./assets/img/favicon-dark.png
+
+# Footnote
+# You may use this option to disable the footnote, "Powered by Jekyll and Minimal Light theme."
+enable_footnote: true
+
+# Auto Dark Mode
+# You may use this option to disable the automatic dark theme.
+auto_dark_mode: true
+
+# Font
+# You may use this option to choose between Serif and Sans Serif fonts.
+font: "Serif" # or "Sans Serif"
+
+# Google Analytics ID
+# Uncomment the line below and fill in your Google Analytics 4 measurement ID (G-XXXXXXXXXX) to enable it.
+# google_analytics: G-XXXXXXXXXX
+
+# The following files will be removed from the generated website.
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - README.md
+  - LICENSE

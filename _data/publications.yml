@@ -1,0 +1,26 @@
+# 새 논문은 이 형식으로 항목을 추가하면 됩니다.
+main:
+
+  - title: Understanding Intensity Saturation in Diffusion Models through Data Covariance
+    authors: <strong>Changsu Shin</strong>, Sungyoon Lee
+    conference_short: ICLR 2027
+    conference: International Conference on Learning Representations
+    pdf: https://openreview.net/forum?id=IulkmLt3Qk
+    code: https://github.com/SCS-hanyang/intensity-saturation
+    page: https://scs-hanyang.github.io/intensity-saturation/
+    bibtex: ./assets/files/intensity_saturation_bib.txt
+    summary: We explain why diffusion models make broad regions too bright or dark, and reduce it with a small sampling step.
+    image: ./assets/img/intensity_saturation_thumb.webp
+    image_full: ./assets/img/intensity_saturation.webp
+
+  - title: Memorization Detection in Diffusion Models via Text Embedding Interpolation
+    authors: <strong>Changsu Shin</strong>, Jinseong Park, Sungyoon Lee
+    conference_short: ICLR 2027
+    conference: International Conference on Learning Representations
+    pdf: https://openreview.net/forum?id=kz4LsXfdX1
+    code: https://github.com/SCS-hanyang/condition-jacobian-memorization-detection
+    page: https://scs-hanyang.github.io/condition-jacobian-memorization-detection/
+    bibtex: ./assets/files/memorization_detection_bib.txt
+    summary: We detect prompts that reproduce training images at the first denoising step, before an image is generated.
+    image: ./assets/img/memorization_detection_thumb.webp
+    image_full: ./assets/img/memorization_detection.webp
